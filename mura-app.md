@@ -4,7 +4,6 @@ Welcome to the muraapp wiki!
 * install画面を作る
 * テキストメッセージを受信することができる 目標
 * visual designをあてる
----
 * messageの受信をpush通知で確認することが出来る
 * テキストメッセージを.muraに送信することができる
 * 通知範囲を位置情報によって制御できる
@@ -14,6 +13,12 @@ Welcome to the muraapp wiki!
 
 ### coding policy
 * localization対応できるようにラベルは外に出しておく
+
+## 用語
+* ユーザー
+* スレッド
+* メッセージ
+* mura圏内
 
 ## enviroment
 * Client
