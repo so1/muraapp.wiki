@@ -3,13 +3,13 @@
 * subtitle
 * summary
 * body
-** text
-** url
-** imageUrl
+  * text
+  * url
+  * imageUrl
 * locationData
-** attitude
-** latitude
-** radius
+  * attitude
+  * latitude
+  * radius
 * postedAt
 * updatedAt
 * releasedAt
