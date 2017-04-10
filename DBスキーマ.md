@@ -13,6 +13,7 @@
 * postedAt
 * updatedAt
 * releasedAt
+push通知を配信する日時
 * expiredAt
 # ユーザー
 ## プロフィール
